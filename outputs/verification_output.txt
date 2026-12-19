@@ -1,0 +1,31 @@
+=== check_lean.sh ===
+Lean (version 4.35.0, release-platform, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'KerrRadial.barrier_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrRadial.amplitude_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrRadial.core_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrRadial.potential_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrRadial.potential_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrRadial.flux_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrRadial.zero_of_flux_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrRadial.mode_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== python3 -I -B verify_pc4674.py ===
+ok complex ring
+ok separation
+ok radial speed
+ok time coefficient
+ok mixed time-angle coefficient
+ok angular singular term
+ok regular first time derivative
+ok regular first angle derivative
+ok turning interval derivative
+ok logarithmic conjugation
+ok outgoing amplitude -1
+ok outgoing amplitude 1
+ok rotated identity
+ok vertical strip sign
+ok flux differentiation
+ok unit-current amplitude numerator
+ok horizon phase derivative in radius
+ok radiation phase derivative in radius
+ok summation and rate budget
